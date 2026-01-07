@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme overrides -->
+    <!-- Use dark surfaces so backgrounds are not bright in dark mode -->
+    <color name="surfaceLight">#121212</color>
+    <color name="surfaceWhite">#121212</color>
+    <color name="surfaceCard">#1E1E1E</color>
+
+    <!-- Text colors for dark background -->
+    <color name="textPrimary">#FFFFFFFF</color>
+    <color name="textSecondary">#B0BEC5</color>
+    <color name="textLight">#78909C</color>
+    <color name="textWhite">#FFFFFFFF</color>
+</resources>
