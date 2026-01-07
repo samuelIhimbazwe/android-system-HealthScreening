@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HealthScreening" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primaryBlue</item>
+        <item name="colorPrimaryVariant">@color/primaryBlueDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/accentPurple</item>
+        <item name="colorSecondaryVariant">@color/accentPurpleLight</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/surfaceLight</item>
+        <item name="colorSurface">@color/surfaceWhite</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+        <item name="colorOnBackground">@color/textPrimary</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primaryBlueDark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/surfaceWhite</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        
+        <!-- Error color -->
+        <item name="colorError">@color/statusWarning</item>
+        <item name="colorOnError">@color/white</item>
+    </style>
+
+    <style name="Theme.HealthScreening" parent="Base.Theme.HealthScreening" />
+</resources>

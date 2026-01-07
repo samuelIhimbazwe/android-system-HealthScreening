@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Health Screening</string>
+    <string name="app_tagline">Track Student Health with Ease</string>
+    <string name="welcome_message">Welcome to Health Screening</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="students_title">Students</string>
+    <string name="screening_title">Screening</string>
+    <string name="referrals_title">Referrals</string>
+    <string name="settings_title">Settings</string>
+</resources>

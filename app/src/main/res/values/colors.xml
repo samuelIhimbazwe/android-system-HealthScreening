@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors - Modern Healthcare Blue/Teal -->
+    <color name="primaryBlue">#00B4D8</color>
+    <color name="primaryBlueDark">#0096C7</color>
+    <color name="primaryBlueLight">#90E0EF</color>
+    <color name="secondaryTeal">#48CAE4</color>
+    <color name="secondaryTealDark">#00B4D8</color>
+    
+    <!-- Accent Colors - Vibrant and Energetic -->
+    <color name="accentPurple">#7209B7</color>
+    <color name="accentPurpleLight">#B5179E</color>
+    <color name="accentOrange">#F72585</color>
+    <color name="accentGreen">#06FFA5</color>
+    <color name="accentYellow">#FFD60A</color>
+
+    <!-- Background / Surfaces -->
+    <color name="surfaceLight">#F8F9FA</color>
+    <color name="surfaceWhite">#FFFFFF</color>
+    <color name="surfaceCard">#FFFFFF</color>
+    <color name="surfaceDark">#023047</color>
+    <color name="surfaceGradientStart">#CAF0F8</color>
+    <color name="surfaceGradientEnd">#ADE8F4</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#023047</color>
+    <color name="textSecondary">#6C757D</color>
+    <color name="textLight">#ADB5BD</color>
+    <color name="textWhite">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="statusPending">#FFD60A</color>
+    <color name="statusCompleted">#06FFA5</color>
+    <color name="statusWarning">#F72585</color>
+    <color name="statusInfo">#48CAE4</color>
+    <color name="statusSuccess">#06D6A0</color>
+    
+    <!-- Chart/Data Visualization Colors -->
+    <color name="chart1">#7209B7</color>
+    <color name="chart2">#F72585</color>
+    <color name="chart3">#06FFA5</color>
+    <color name="chart4">#FFD60A</color>
+    <color name="chart5">#48CAE4</color>
+</resources>
