@@ -1,93 +1,209 @@
-# final-project-group-fg
+# Health Screening App 🏥
 
+A modern, vibrant Android application for tracking student health screenings in schools and healthcare facilities.
 
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![Android](https://img.shields.io/badge/platform-Android-green)
+![Material Design](https://img.shields.io/badge/design-Material%203-purple)
 
-## Getting started
+## 📱 Overview
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Health Screening is a comprehensive mobile application designed to help healthcare workers and school administrators track, manage, and monitor student health screenings efficiently. The app features a beautiful, modern UI with an attractive color scheme inspired by healthcare and wellness.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## ✨ Features
 
-## Add your files
+### Core Functionality
+- 📊 **Dashboard**: Real-time statistics and screening trends
+- 👥 **Student Management**: Add, view, and search student records
+- 🏥 **Health Screenings**: Comprehensive screening forms with multiple health parameters
+- 📋 **Referrals**: Track and manage student health referrals
+- ⚙️ **Settings**: Customize app preferences, backup/restore data
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+### Health Screening Parameters
+- Basic information (name, ID, class, gender)
+- Physical measurements (height, weight)
+- Vision screening (left/right eye)
+- Hygiene assessment
+- Deworming status
+- Health observations and notes
+
+### Data Management
+- 📤 **Excel Export**: Generate reports for external use
+- 💾 **Backup & Restore**: Secure local data backup
+- 🔍 **Search & Filter**: Quick access to student records
+- 📊 **Statistics**: Track screening completion and trends
+
+## 🎨 Design
+
+The app features a modern, healthcare-inspired color scheme:
+
+### Primary Colors
+- **Vibrant Blue** (#00B4D8): Main brand color
+- **Teal** (#48CAE4): Supporting accent
+- **Purple** (#7209B7): Action highlights
+
+### Design Features
+- ✅ Gradient toolbar (blue → teal → purple)
+- ✅ Rounded corners on all buttons and cards
+- ✅ Material 3 Design System
+- ✅ Elevated cards with shadows
+- ✅ Color-coded sections for easy navigation
+- ✅ Icon-based bottom navigation
+
+See [COLOR_PALETTE.md](COLOR_PALETTE.md) for complete color reference.  
+See [DESIGN_GUIDE.md](DESIGN_GUIDE.md) for detailed design documentation.
+
+## 🏗️ Tech Stack
+
+- **Language**: Java
+- **Min SDK**: Android 8.0 (API 26)
+- **Target SDK**: Android 13+ (API 36)
+- **Design**: Material Design 3
+- **Database**: SQLite (via DatabaseHelper)
+- **Export**: Apache POI for Excel generation
+
+### Dependencies
+- AndroidX AppCompat
+- Material Components
+- ConstraintLayout
+- Apache POI (5.2.5) for Excel export
+
+## 📂 Project Structure
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/eugenendzhwe-group/final-project-group-fg.git
-git branch -M main
-git push -uf origin main
+app/
+├── src/main/
+│   ├── java/com/example/healthscreening/
+│   │   ├── data/           # Data layer (DB, repositories)
+│   │   │   ├── DatabaseHelper.java
+│   │   │   ├── StudentRepository.java
+│   │   │   ├── ReferralRepository.java
+│   │   │   └── ReportExporter.java
+│   │   ├── ui/             # UI layer (activities, fragments, adapters)
+│   │   │   ├── MainActivity.java
+│   │   │   ├── DashboardFragment.java
+│   │   │   ├── StudentsFragment.java
+│   │   │   ├── ScreeningFragment.java
+│   │   │   ├── ReferralsFragment.java
+│   │   │   ├── SettingsFragment.java
+│   │   │   └── *Adapter.java
+│   │   └── MainActivity.java
+│   └── res/
+│       ├── drawable/       # Gradients, backgrounds, icons
+│       ├── layout/         # XML layouts for all screens
+│       ├── menu/           # Bottom navigation menu
+│       ├── values/
+│       │   ├── colors.xml  # Complete color palette
+│       │   ├── themes.xml  # Material 3 theme configuration
+│       │   ├── styles.xml  # Reusable styles
+│       │   └── strings.xml # App strings
+│       └── xml/            # Backup rules, data extraction
 ```
 
-## Integrate with your tools
+## 🚀 Getting Started
 
-- [ ] [Set up project integrations](https://gitlab.com/eugenendzhwe-group/final-project-group-fg/-/settings/integrations)
+### Prerequisites
+- Android Studio Arctic Fox or later
+- JDK 11 or later
+- Android SDK with API 26+
 
-## Collaborate with your team
+### Installation
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd HealthScreening
+   ```
 
-## Test and Deploy
+2. **Open in Android Studio**
+   - File → Open → Select the project folder
+   - Wait for Gradle sync to complete
 
-Use the built-in continuous integration in GitLab.
+3. **Build the project**
+   ```bash
+   ./gradlew assembleDebug
+   ```
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+4. **Run on device/emulator**
+   - Connect your Android device or start an emulator
+   - Click Run (▶️) in Android Studio
 
-***
+## 📖 Usage
 
-# Editing this README
+### Adding a Student
+1. Navigate to **Students** tab
+2. Tap **Add New Student** button
+3. Fill in student information
+4. Save the record
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+### Performing a Screening
+1. Go to **Screening** tab
+2. Select screening type (First/Follow-up)
+3. Enter or select student
+4. Complete all health parameters
+5. Save the screening
 
-## Suggestions for a good README
+### Managing Referrals
+1. Open **Referrals** tab
+2. Fill in referral form
+3. Select referral type and add notes
+4. Tap **Send Referral**
+5. Track status in Referral History
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+### Generating Reports
+1. Navigate to **Dashboard**
+2. Tap **Generate Report**
+3. Select date range (if applicable)
+4. Report exports as Excel file
 
-## Name
-Choose a self-explaining name for your project.
+## 🎯 Prototype Features
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+This is a **prototype version** with the following focus:
+- ✅ Complete UI/UX design with attractive colors
+- ✅ All navigation flows implemented
+- ✅ Core data structures in place
+- ✅ Local database for persistence
+- ✅ Excel export functionality
+- ⏳ Network sync (future enhancement)
+- ⏳ Cloud backup (future enhancement)
+- ⏳ Multi-user support (future enhancement)
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## 🎨 Customization
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+### Changing Colors
+Edit `app/src/main/res/values/colors.xml` to customize the color scheme.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+### Modifying Layouts
+All layouts are in `app/src/main/res/layout/`. Edit XML files to adjust UI.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+### Adding New Screening Parameters
+1. Update `DatabaseHelper.java` to add columns
+2. Modify form layouts in `activity_first_screening.xml`
+3. Update data models and repositories
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## 📝 License
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+This project is a prototype for educational and demonstration purposes.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+## 🤝 Contributing
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+As this is a prototype, contributions are welcome for:
+- UI/UX improvements
+- Additional health screening parameters
+- Enhanced data visualization
+- Performance optimizations
+- Bug fixes
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## 📧 Contact
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+For questions or support, please create an issue in the repository.
 
-## License
-For open source projects, say how it is licensed.
+## 🙏 Acknowledgments
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+- Material Design icons and components by Google
+- Apache POI for Excel generation
+- Color palette inspired by modern healthcare design trends
+
+---
+
+**Built with ❤️ using Android & Material Design 3**
