@@ -1,2 +1,3 @@
 -e "build/\nlocal.properties" 
 -e "\nbuild/\nlocal.properties" 
+-e "\nbuild/\nlocal.properties" 
